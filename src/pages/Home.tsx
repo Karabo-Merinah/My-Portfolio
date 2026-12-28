@@ -1,7 +1,12 @@
+import Navbar from '../components/Navbar'
+
 export default function Home() {
   return (
-    <main>
-      <h1>Karabo Merinah.</h1>
-    </main>
+    <>
+      <Navbar />
+
+      <main>
+      </main>
+    </>
   )
 }
