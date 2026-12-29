@@ -1,4 +1,5 @@
 import Navbar from '../components/Navbar'
+import Hero from '../sections/Hero'
 
 export default function Home() {
   return (
@@ -6,6 +7,7 @@ export default function Home() {
       <Navbar />
 
       <main>
+        <Hero />
       </main>
     </>
   )
