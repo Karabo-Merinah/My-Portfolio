@@ -1,0 +1,47 @@
+.about {
+  max-width: 1248px;
+  margin: auto;
+  padding: 70px 0;
+  display: flex;
+  gap: 65px;
+  border-bottom: 1px solid #dddfe1;
+}
+
+.about-heading {
+  width: 40%;
+}
+
+.about-heading p {
+  font-size: 12px;
+  color: #666666;
+  margin-bottom: 12px;
+}
+
+.about-heading h2 {
+  font-family: 'Instrument Serif', serif;
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.about-heading span {
+  display: block;
+  font-style: italic;
+  color: #666666;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.about-values {
+  font-size: 16px;
+  font-weight: 500;
+}
