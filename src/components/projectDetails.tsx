@@ -1,4 +1,5 @@
 import type { Project } from '../types/Project'
+import '../styles/ProjectDetails.css'
 
 interface ProjectDetailsProps {
   project: Project
