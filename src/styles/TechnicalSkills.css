@@ -1,0 +1,86 @@
+.technical-skills {
+  max-width: 1248px;
+  margin: auto;
+  padding: 70px 0;
+  border-bottom: 1px solid #dddfe1;
+}
+
+.technical-skills h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.skill-details {
+  margin-bottom: 35px;
+}
+
+.skill-details h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.technology {
+  width: 65px;
+  height: 65px;
+  background-color: #ffffff;
+  border: 1px solid #dddfe1;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transition: transform 0.2s;
+}
+
+.technology img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.technology p {
+  font-size: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.technology:hover,
+.technology:focus {
+  transform: translateY(-5px) rotate(-4deg);
+  z-index: 2;
+}
+
+.technology-name {
+  position: absolute;
+  bottom: 115%;
+  background-color: #171717;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 6px 12px;
+  white-space: nowrap;
+  display: none;
+}
+
+.technology:hover .technology-name,
+.technology:focus .technology-name {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .technology {
+    transition: none;
+  }
+
+  .technology:hover,
+  .technology:focus {
+    transform: none;
+  }
+}

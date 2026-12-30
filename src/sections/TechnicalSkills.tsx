@@ -1,4 +1,5 @@
 import { skills } from '../constants/skills'
+import '../styles/TechnicalSkills.css'
 
 export default function TechnicalSkills() {
     return (
