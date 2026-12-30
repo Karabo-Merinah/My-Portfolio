@@ -1,5 +1,6 @@
 import ProjectDetails from '../components/ProjectDetails'
 import { projects } from '../constants/projects'
+import '../styles/SelectedProjects.css'
 
 export default function SelectedProjects() {
   return (

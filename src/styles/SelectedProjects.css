@@ -1,0 +1,35 @@
+.selected-projects {
+  max-width: 1248px;
+  margin: auto;
+  padding: 70px 0;
+  border-bottom: 1px solid #dddfe1;
+}
+
+.projects-heading {
+  margin-bottom: 30px;
+}
+
+.projects-heading h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.projects-heading p {
+  font-size: 17px;
+  color: #666666;
+}
+
+.featured-project {
+  margin-bottom: 28px;
+}
+
+.featured-project .project-image {
+  height: 410px;
+}
+
+.other-projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
