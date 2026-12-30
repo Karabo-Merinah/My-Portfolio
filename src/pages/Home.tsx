@@ -2,6 +2,7 @@ import Navbar from '../components/Navbar'
 import Hero from '../sections/Hero'
 import About from '../sections/About'
 import SelectedProjects from '../sections/SelectedProjects'
+import TechnicalSkills from '../sections/TechnicalSkills'
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
         <Hero />
         <About />
         <SelectedProjects />
+        <TechnicalSkills />
       </main>
     </>
   )
